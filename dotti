@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Just for Fun Survey 💌</title>
+</head>
+<body>
+  <h1>💖 Cute Little Q&A 💖</h1>
+
+  <form>
+    <p>1. Хэрэв чи нэг өдрийг чөлөөтэй өнгөрүүлж болох байсан бол?</p>
+    <input type="radio" name="q1"> Унтана <br>
+    <input type="radio" name="q1"> Кино үзнэ <br>
+    <input type="radio" name="q1"> Аялаад гарна <br>
+    <input type="radio" name="q1"> Найзтайгаа цагийг өнгөрөөнө <br>
+    <input type="radio" name="q1"> Нууцхан crush-тайгаа уулзана <br><br>
+
+    <p>2. Чамд одоогоор хэн нэгэн таалагдаж байна уу?</p>
+    <input type="radio" name="q2"> Тийм <br>
+    <input type="radio" name="q2"> Үгүй <br>
+    <input type="radio" name="q2"> Мэдэхгүй ээ <br>
+    <input type="radio" name="q2"> Тийм ээ... гэхдээ тэр яаж бодож байгаа бол гэж гайхдаг <br><br>
+
+    <input type="submit" value="🩷 Явуулах 🩷">
+  </form>
+</body>
+</html>
